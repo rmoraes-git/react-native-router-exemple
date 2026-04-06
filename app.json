@@ -24,6 +24,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "expo": {
+      "name": "meu-app",
+      "slug": "meu-app",
+      "scheme": "meuapp"
     }
   }
 }
