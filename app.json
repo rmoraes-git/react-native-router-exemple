@@ -7,6 +7,7 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "scheme": "meuapp",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -20,15 +21,17 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.rmoraesgit.meuprojeto35"
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "expo": {
-      "name": "meu-app",
-      "slug": "meu-app",
-      "scheme": "meuapp"
-    }
+    "extra": {
+      "eas": {
+        "projectId": "483db99f-ce6a-4d15-a25c-e79605673e94"
+      }
+    },
+    "owner": "rmoraes-git"
   }
 }
